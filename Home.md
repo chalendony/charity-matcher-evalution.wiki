@@ -11,24 +11,24 @@ News: 1000
 Charities: 5000
 
 Charity Category
-Animals
-Arts, Culture, Humanities
-Community Development
-Education
-Environment
-Health
-Human Services
-International
-Human and Civil Rights
-Religion
-Research & Public Policy
+* Animals
+* Arts, Culture, Humanities
+* Community Development
+* Education
+* Environment
+* Health
+* Human Services
+* International
+* Human and Civil Rights
+* Religion
+* Research & Public Policy
 
 
  
 Algorithm
-Naive Bayes
-SVM
-Word2Vec
+* Multinomial Naive Bayes
+* SVM
+* Word2Vec
 
 
 Future Work: German Language
